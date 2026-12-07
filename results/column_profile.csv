@@ -1,0 +1,21 @@
+field,dtype,role,nonmissing,distinct,missing,missing_pct,mode,mode_count
+Hours_Studied,int64,predictor,6607,41,0,0.0,20,465
+Attendance,int64,predictor,6607,41,0,0.0,67,190
+Parental_Involvement,object,predictor,6607,3,0,0.0,Medium,3362
+Access_to_Resources,object,predictor,6607,3,0,0.0,Medium,3319
+Extracurricular_Activities,object,predictor,6607,2,0,0.0,Yes,3938
+Sleep_Hours,int64,predictor,6607,7,0,0.0,7,1741
+Previous_Scores,int64,predictor,6607,51,0,0.0,66,165
+Motivation_Level,object,predictor,6607,3,0,0.0,Medium,3351
+Internet_Access,object,predictor,6607,2,0,0.0,Yes,6108
+Tutoring_Sessions,int64,predictor,6607,9,0,0.0,1,2179
+Family_Income,object,predictor,6607,3,0,0.0,Low,2672
+Teacher_Quality,object,predictor,6529,3,78,1.1805660662933253,Medium,3925
+School_Type,object,predictor,6607,2,0,0.0,Public,4598
+Peer_Influence,object,predictor,6607,3,0,0.0,Positive,2638
+Physical_Activity,int64,predictor,6607,7,0,0.0,3,2545
+Learning_Disabilities,object,predictor,6607,2,0,0.0,No,5912
+Parental_Education_Level,object,predictor,6517,3,90,1.362191614953837,High School,3223
+Distance_from_Home,object,predictor,6540,3,67,1.0140759800211896,Near,3884
+Gender,object,predictor,6607,2,0,0.0,Male,3814
+Exam_Score,int64,target,6607,45,0,0.0,68,759

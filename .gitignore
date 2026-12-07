@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.pdf
+*.tex
+*.zip
+YEU_CAU_DU_AN.md
