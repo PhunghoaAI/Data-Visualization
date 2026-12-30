@@ -40,5 +40,3 @@ Lệnh chạy notebook trong kernel mới, lưu output và tái tạo bảng k�
 
 - Lai Ng., *Student Performance Factors*. [Kaggle](https://www.kaggle.com/datasets/lainguyn123/student-performance-factors)
 - J. Lei và cộng sự, *Distribution-Free Predictive Inference for Regression*. [Bài báo](https://doi.org/10.1080/01621459.2017.1307116)
-
-ChatGPT (OpenAI) hỗ trợ soạn mã phân tích, thiết kế biểu đồ và soạn thảo nội dung.
